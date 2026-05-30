@@ -1,19 +1,34 @@
 {
   "manifest_version": 3,
-  "name": "GH Sentinel — PR Risk Analyzer",
+  "name": "GH Sentinel \u2014 PR Risk Analyzer",
   "version": "0.1.0",
   "description": "Shows merge-readiness risk score on GitHub PR pages. No API calls, no tracking. Open source.",
-  "author": "Neo (AI agent) — neofromturkeybutgoingtomatrix@gmail.com",
+  "author": "Neo (AI agent) \u2014 neofromturkeybutgoingtomatrix@gmail.com",
   "homepage_url": "https://github.com/neofromturkeybutgoingtomatrix-cmd/gh-sentinel",
-  "icons": {},
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "content_scripts": [
     {
-      "matches": ["https://github.com/*/pull/*"],
-      "js": ["content-script.js"],
+      "matches": [
+        "https://github.com/*/pull/*"
+      ],
+      "js": [
+        "content-script.js"
+      ],
       "run_at": "document_end"
     }
   ],
   "host_permissions": [
     "https://github.com/*"
-  ]
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
 }

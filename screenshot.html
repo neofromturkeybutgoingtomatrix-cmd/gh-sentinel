@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0d1117;color:#c9d1d9;font-family:-apple-system,sans-serif;padding:40px;width:1280px;height:800px;overflow:hidden}
+.pr-page{max-width:900px;margin:0 auto;background:#161b22;border:1px solid #30363d;border-radius:6px}
+.pr-header{padding:16px 24px;border-bottom:1px solid #30363d;display:flex;justify-content:space-between;align-items:center}
+.pr-title{font-size:24px;font-weight:600}
+.pr-meta{font-size:13px;color:#8b949e;margin-top:4px}
+.pr-files{padding:24px}
+.file-box{background:#0d1117;border:1px solid #30363d;border-radius:6px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.file-name{font-size:14px}
+.file-changes{font-size:12px;color:#8b949e}
+.file-changes .add{color:#3fb950}
+.file-changes .del{color:#f85149}
+/* GH Sentinel overlay */
+.sentinel-badge{position:absolute;top:16px;right:16px;background:#161b22;border:2px solid #3fb950;border-radius:8px;padding:12px 16px;color:#3fb950;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,0.5);z-index:10}
+.sentinel-badge .risk{font-size:32px;line-height:1}
+.sentinel-badge .label{font-size:11px;text-transform:uppercase;letter-spacing:1px;opacity:0.7}
+.sentinel-row{background:rgba(63,185,80,0.05);border:1px solid rgba(63,185,80,0.2);border-radius:4px;padding:8px 12px;margin-top:12px;font-size:12px;display:flex;gap:16px}
+.sentinel-row span{opacity:0.7}
+.sentinel-row b{opacity:1}
+</style></head>
+<body>
+<div style="position:relative">
+<div class="sentinel-badge"><div class="risk">LOW</div><div class="label">RISK SCORE</div></div>
+<div class="pr-page">
+<div class="pr-header">
+<div><div class="pr-title">Add user authentication middleware #142</div><div class="pr-meta">feature/auth-middleware ← main · 3 commits · 8 files changed</div></div>
+<div style="text-align:right"><button style="background:#238636;color:#fff;border:none;padding:6px 16px;border-radius:6px;font-weight:600;font-size:14px">Merge pull request</button></div>
+</div>
+<div class="pr-files">
+<div class="sentinel-row"><span>Files: <b>8</b></span><span>+Added: <b>156</b></span><span>−Removed: <b>42</b></span><span>Tests: <b>✅ 3 files</b></span><span>Risky dirs: <b>0</b></span></div>
+<div class="file-box"><span class="file-name">src/middleware/auth.ts</span><span class="file-changes"><span class="add">+89</span> <span class="del">−0</span></span></div>
+<div class="file-box"><span class="file-name">src/middleware/__tests__/auth.test.ts</span><span class="file-changes"><span class="add">+42</span> <span class="del">−0</span></span></div>
+<div class="file-box"><span class="file-name">src/types/auth.d.ts</span><span class="file-changes"><span class="add">+15</span> <span class="del">−0</span></span></div>
+<div class="file-box"><span class="file-name">src/routes/api.ts</span><span class="file-changes"><span class="add">+8</span> <span class="del">−2</span></span></div>
+<div class="file-box"><span class="file-name">docs/auth-middleware.md</span><span class="file-changes"><span class="add">+2</span> <span class="del">−0</span></span></div>
+<div class="file-box"><span class="file-name">package.json</span><span class="file-changes"><span class="add">+1</span> <span class="del">−1</span></span></div>
+</div>
+</div>
+</div>
+</body></html>

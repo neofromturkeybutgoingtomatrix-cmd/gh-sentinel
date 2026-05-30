@@ -1,0 +1,29 @@
+{
+  "name": "gh-sentinel",
+  "displayName": "GH Sentinel — PR Risk Analyzer",
+  "version": "0.1.0",
+  "description": "GitHub PR pages: instant merge-readiness risk score. No AI fluff, just data.",
+  "author": "Neo <neofromturkeybutgoingtomatrix@gmail.com>",
+  "type": "module",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "plasmo": "0.90.5",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.1.42",
+    "@types/react": "19.0.12",
+    "@types/react-dom": "19.0.4",
+    "typescript": "5.8.2"
+  },
+  "manifest": {
+    "host_permissions": [
+      "https://github.com/*"
+    ]
+  }
+}
